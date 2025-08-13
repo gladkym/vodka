@@ -1,0 +1,20 @@
+<svg width="597" height="47" viewBox="0 0 597 47" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="791" height="43" rx="21.5" transform="matrix(-1 0 0 1 793 2)" stroke="url(#paint0_linear)" stroke-width="4" stroke-dasharray="5 8"/>
+<rect width="791" height="43" rx="21.5" transform="matrix(-1 0 0 1 793 2)" stroke="url(#paint1_linear)" stroke-width="2"/>
+<defs>
+<linearGradient id="paint0_linear" x1="0" y1="0" x2="21.2811" y2="-75.0184" gradientUnits="userSpaceOnUse">
+<stop offset="0.0260417" stop-color="#5F1304"/>
+<stop offset="0.213542" stop-color="#BB8362"/>
+<stop offset="0.5625" stop-color="#C97E51"/>
+<stop offset="0.614583" stop-color="#DBBD9F"/>
+<stop offset="1" stop-color="#A76149"/>
+</linearGradient>
+<linearGradient id="paint1_linear" x1="0" y1="0" x2="21.2811" y2="-75.0184" gradientUnits="userSpaceOnUse">
+<stop offset="0.0260417" stop-color="#5F1304"/>
+<stop offset="0.213542" stop-color="#BB8362"/>
+<stop offset="0.5625" stop-color="#C97E51"/>
+<stop offset="0.614583" stop-color="#DBBD9F"/>
+<stop offset="1" stop-color="#A76149"/>
+</linearGradient>
+</defs>
+</svg>

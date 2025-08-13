@@ -1,0 +1,94 @@
+@media screen and (-ms-high-contrast: active), (-ms-high-contrast: none) {
+
+    #preloader .title::before, #preloader .label::before, #preloader .desc::before {display: none;}
+    #preloader .form p span{color: rgba(157, 94, 67, 1);background: none;}
+    #preloader svg path {
+        fill: #000;
+        stroke: transparent;
+    }
+    section.start .boutle img {
+        max-width: 1090px;
+        left: -534px;
+        top: -333px;
+        transform: none;
+    }
+
+    section.page .animated{
+        transform: none;
+        opacity: 1;
+    }
+
+    section.page h2{background-image: none;color: #BB8362;}
+    .vodka-list .item .content .name{background-image: none;}
+
+    .vodka-list .item.js-open .big-name{background-image: none;}
+    section.production .animate-content .vitte .person{left: -50px;}
+    section.production .gears .gear-2{height: 240px;width: 240px;margin-top: -20px;}
+    section.production .mehanic.js-active .wills > *, section.production .mobile-mehanic.js-active .wills > *{
+        height: 50px;
+        margin-top: 5px;
+        margin-left: -5px;
+    }
+    section.production .bottles > .item {left: 0;}
+    section.contacts .form .field-box::after{left: 0px;}
+    .ui-button span{background-image: none;}
+
+    section.production .road .wills > img{
+        width: 50px;
+        height: 50px;
+    }
+
+
+    section.production .animate-content .vitte .person {height: auto;margin-top: 30px;}
+
+    .slick-slider .slick-dots {left: 0;}
+
+    .cocktails-list .item.js-open .opened-img, .cocktails-list .item.js-big .opened-img {
+        transform: scale(0.7);
+    }
+}
+
+@media screen and (-ms-high-contrast: active), (-ms-high-contrast: none) and (max-height: 1200px) {
+    .ui-text{height: 50px;}
+    section.contacts .form .ui-input{margin-top: 15px;margin-bottom: 15px;}
+    section.contacts .logo img {height: 60px;}
+}
+@media screen and (-ms-high-contrast: active), (-ms-high-contrast: none) and (max-width: 1366px) {
+    section.production .gears .gear-2 {height: 145px;width: 145px;}
+    section.production .mehanic.js-active .gear-1{
+        height: 200px;
+        width: 200px;
+    }
+    section.production .road .wills img {
+        height: 35px;
+        width: 35px;
+        margin-top: 7px;
+    }
+
+    .vodka-list .item.js-open{transform: translateY(0);top: -30vh !important;}
+    .vodka-list > .item.is-wait {margin-top: 0; margin-left: -40px;}
+    .vodka-list > .item .content{top: 0;}
+    .vodka-list .item.js-open .img .image{bottom: 50px;}
+    .vodka-list .item .collection-item-slider .slick-arrow{top: calc(100% - 90px);}
+    .vodka-list .item .collection-item-slider .slick-dots{bottom: 55px;}
+    .vodka-list .item .img .bg2{top: 0;}
+    .vodka-list .item .img .bg{top: -30px;}
+    section.cocktails .cocktails-nav{margin-top: 20px;}
+
+    .cocktails-list .item .opened-img.opened-img-3 {
+        right: -150px;
+    }
+    .cocktails-list .item .opened-img.opened-img-2 {right: -200px;}
+
+
+    section.production .animate-content .vitte .person{height: 250px;}
+    section.production .mehanic.js-active .wills > *, section.production .mobile-mehanic.js-active .wills > *{
+        height: 35px;
+        margin-top: 8px;
+        margin-left: -3px;
+    }
+
+
+    .footer, .mobile-footer{margin-top: 0;padding-top: 0;}
+
+}

@@ -1,0 +1,28 @@
+<svg width="37" height="38" viewBox="0 0 37 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle r="16.7048" transform="matrix(-1 0 0 1 18.4867 19.0266)" fill="#F5F1E5" stroke="url(#paint0_linear)" stroke-width="3"/>
+<circle r="4.56827" transform="matrix(-1 0 0 1 18.4867 19.0268)" fill="#F5F1E5" stroke="url(#paint1_linear)" stroke-width="3"/>
+<line y1="-0.5" x2="9.70923" y2="-0.5" transform="matrix(4.37114e-08 1 1 -4.37114e-08 18.4868 4.4624)" stroke="url(#paint2_linear)"/>
+<defs>
+<linearGradient id="paint0_linear" x1="0" y1="0" x2="12.6862" y2="-2.43108" gradientUnits="userSpaceOnUse">
+<stop offset="0.0260417" stop-color="#5F1304"/>
+<stop offset="0.213542" stop-color="#BB8362"/>
+<stop offset="0.5625" stop-color="#C97E51"/>
+<stop offset="0.614583" stop-color="#DBBD9F"/>
+<stop offset="1" stop-color="#A76149"/>
+</linearGradient>
+<linearGradient id="paint1_linear" x1="0" y1="0" x2="4.22875" y2="-0.810359" gradientUnits="userSpaceOnUse">
+<stop offset="0.0260417" stop-color="#5F1304"/>
+<stop offset="0.213542" stop-color="#BB8362"/>
+<stop offset="0.5625" stop-color="#C97E51"/>
+<stop offset="0.614583" stop-color="#DBBD9F"/>
+<stop offset="1" stop-color="#A76149"/>
+</linearGradient>
+<linearGradient id="paint2_linear" x1="0" y1="0" x2="0.786058" y2="-1.46253" gradientUnits="userSpaceOnUse">
+<stop offset="0.0260417" stop-color="#5F1304"/>
+<stop offset="0.213542" stop-color="#BB8362"/>
+<stop offset="0.5625" stop-color="#C97E51"/>
+<stop offset="0.614583" stop-color="#DBBD9F"/>
+<stop offset="1" stop-color="#A76149"/>
+</linearGradient>
+</defs>
+</svg>
